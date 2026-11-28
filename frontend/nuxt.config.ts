@@ -12,6 +12,15 @@ export default defineNuxtConfig( {
     ],
     app: {
         pageTransition: { name: 'page', mode: 'out-in' },
+        head: {
+            // The SVG follows the visitor's light/dark setting; the .ico is for browsers without SVG favicons
+            link: [
+                { rel: 'icon', href: '/favicon.ico', sizes: '48x48' },
+                { rel: 'icon', href: '/favicon.svg', type: 'image/svg+xml' },
+                { rel: 'apple-touch-icon', href: '/apple-touch-icon.png' },
+                { rel: 'manifest', href: '/site.webmanifest' },
+            ],
+        },
     },
     // Light ("hero") and dark ("villain") mode: a `dark` class on <html>, following the OS until the visitor picks one
     colorMode: {
