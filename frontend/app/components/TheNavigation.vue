@@ -2,6 +2,10 @@
 const route = useRoute()
 const open = ref(false)
 
+// Slide the header away while scrolling down, and back in when scrolling up (see main.css)
+const header = ref<HTMLElement | null>(null)
+const { hidden } = useHideOnScroll(header, { pinned: open })
+
 const navigation = [
     { name: 'Home', href: '/', icon: 'uil:rocket' },
     { name: 'Blog', href: '/blog', icon: 'uil:book-open' },
@@ -25,7 +29,7 @@ onBeforeUnmount(() => window.removeEventListener('keydown', closeOnEscape))
 </script>
 
 <template>
-    <header class="sticky top-0 z-40 px-4 pt-3 sm:px-6 lg:px-10">
+    <header ref="header" class="site-header sticky top-0 z-40 px-4 pt-3 sm:px-6 lg:px-10" :data-hidden="hidden || undefined">
         <nav class="relative mx-auto max-w-6xl" aria-label="Main">
             <div class="comic-panel flex items-center justify-between gap-3 rounded-2xl px-3 py-2 sm:px-5 lg:py-3">
                 <TheLogo/>
