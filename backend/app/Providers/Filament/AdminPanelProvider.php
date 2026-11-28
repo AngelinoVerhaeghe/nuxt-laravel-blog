@@ -96,7 +96,7 @@ class AdminPanelProvider extends PanelProvider
 			//->breadcrumbs(false)	// Disable the breadcrumbs
 			//->topNavigation() // Top Navigation instead of sidebar
 			//->maxContentWidth('full') // Full width
-			->favicon(asset('favicon.ico'))
+			->favicon(asset('favicon.svg'))
 			->plugins([
 				SpotlightPlugin::make()
 			])

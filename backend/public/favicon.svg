@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- Codewave: the logo's tilted comic tile with a lightning bolt. Hero colors by default, villain colors in dark mode. -->
+  <style>
+    .shadow { fill: #2f2a3b; }
+    .tile { fill: #fdf1c4; stroke: #2f2a3b; }
+    .bolt { fill: #f4a9c4; stroke: #2f2a3b; }
+    @media (prefers-color-scheme: dark) {
+      .shadow { fill: #f4a9c4; }
+      .tile { fill: #3c2233; stroke: #d9ccf5; }
+      .bolt { fill: #f4a9c4; stroke: #d9ccf5; }
+    }
+  </style>
+  <g transform="rotate(-6 15 15)">
+    <rect class="shadow" x="5" y="5" width="25" height="25" rx="6.5"/>
+    <rect class="tile" x="2.25" y="2.25" width="25" height="25" rx="6.5" stroke-width="2.5"/>
+    <path class="bolt" d="M11.8 6h8.4l-2.1 6.2h5.4L11.8 25l2.4-8H9.1Z" stroke-width="1.75" stroke-linejoin="round"/>
+  </g>
+</svg>
