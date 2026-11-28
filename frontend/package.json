@@ -12,20 +12,28 @@
   },
   "devDependencies": {
     "@iconify-json/uil": "^1.2.3",
-    "@nuxt/content": "^3.16.2",
-    "@nuxt/icon": "^2.6.2",
-    "@nuxt/image": "^2.2.0",
+    "@nuxt/content": "^3.17.0",
+    "@nuxt/icon": "^2.6.3",
+    "@nuxt/image": "^2.2.1",
     "@nuxtjs/color-mode": "^4.1.0",
     "@tailwindcss/typography": "^0.5.20",
-    "@tailwindcss/vite": "^4.3.3",
-    "@types/node": "^24.19.2",
-    "nuxt": "^4.6.3",
-    "tailwindcss": "^4.3.3",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^24.19.4",
+    "nuxt": "^4.7.0",
+    "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3",
     "vue-tsc": "^3.3.14"
   },
   "dependencies": {
     "@headlessui/vue": "^1.7.23",
     "@heroicons/vue": "^2.2.0"
+  },
+  "overrides": {
+    "readdir-glob": {
+      "minimatch": "^11.0.1"
+    },
+    "@tailwindcss/typography": {
+      "postcss-selector-parser": "^6.1.5"
+    }
   }
 }
